@@ -1,0 +1,11 @@
+import tkinter as tk
+window=tk.Tk()
+window.title("GUI APP")
+window.geometry("200x200")
+l=tk.Label(window,text="My name is Ashleyna",fg="red",bg="blue")
+l.pack()
+e=tk.Entry(window)
+e.pack()
+b=tk.Button(window,text="Click")
+b.pack()
+window.mainloop()
